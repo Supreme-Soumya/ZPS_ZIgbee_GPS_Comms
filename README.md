@@ -211,11 +211,11 @@ The current implementation serves as a basic Zigbee-based wireless GPS tracking 
 - ESP Zigbee SDK Documentation
 - Espressif ESP32-C6 Technical Reference Manual
 - u-blox NEO-7M GPS Module Datasheet
+- NMEA 0183 Sentence Reference (GPGGA / GPRMC)
+- HMC5883L 3-Axis Digital Compass Datasheet
 
 ---
 
 ### License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-- NMEA 0183 Sentence Reference (GPGGA / GPRMC)
-- HMC5883L 3-Axis Digital Compass Datasheet
