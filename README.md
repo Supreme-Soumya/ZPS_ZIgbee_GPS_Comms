@@ -44,6 +44,7 @@ ZPS_ZIgbee_GPS_Node/
 │       ├── end_device.h
 │       ├── gps_reader.c
 │       └── gps_reader.h
+├── LICENSE
 └── README.md
 ```
 
