@@ -36,15 +36,12 @@ ZPS_ZIgbee_GPS_Node/
 ├── src/
 │   ├── gps_coordinator/     # Coordinator firmware — receives + logs GPS data
 │   │   ├── coordinator.c
-│   │   ├── coordinator.h
-│   │   ├── gps_reader.c
-│   │   └── gps_reader.h
+│   │   └── coordinator.h
 │   └── gps_end_device/      # Sensor node firmware — reads GPS + compass, sends over Zigbee
 │       ├── end_device.c
 │       ├── end_device.h
 │       ├── gps_reader.c
 │       └── gps_reader.h
-├── LICENSE
 └── README.md
 ```
 
